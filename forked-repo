@@ -1,0 +1,12 @@
+
+Command:
+curl -s https://api.github.com/repos/saagimounika/mcino-Introduction-to-Git-and-GitHub | python -c 'import json,sys; d=json.load(sys.stdin); print(json.dumps({"full_name":d["full_name"],"fork":d["fork"],"parent":{"full_name":d["parent"]["full_name"]}}, indent=2))'
+
+Terminal output:
+{
+  "full_name": "saagimounika/mcino-Introduction-to-Git-and-GitHub",
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
